@@ -17,13 +17,12 @@ const spaceGrotesk = Space_Grotesk({
 export const metadata: Metadata = {
   title: "Varun Karanda — Frontend Engineer",
   description:
-    "Senior Frontend Engineer with 5 years of experience building scalable, production-grade web applications. Core contributor to the Government of Kerala's K-SMART platform serving 35M+ Users.",
+    "Senior Frontend Engineer with 5 years of experience building scalable, production-grade web applications. Core contributor to a state-scale e-governance platform serving 35M+ users.",
   keywords: [
     "Frontend Engineer",
     "React Developer",
     "Software Engineer",
     "Kerala",
-    "K-SMART",
     "Next.js",
     "TypeScript",
   ],
@@ -31,7 +30,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Varun Karanda — Frontend Engineer",
     description:
-      "5 years building production-grade web apps. Core contributor to K-SMART — Kerala's flagship platform for 35M citizens.",
+      "5 years building production-grade web apps. Core contributor to a state-scale platform serving 35M+ citizens.",
     type: "website",
   },
 };

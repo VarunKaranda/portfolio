@@ -16,7 +16,7 @@ const highlights = [
   {
     icon: Sparkles,
     title: "Gov-Scale Engineering",
-    desc: "Core contributor to K-SMART — Kerala's flagship e-governance platform serving 35M+ users.",
+    desc: "Core contributor to a state-scale e-governance platform serving 35M+ users.",
     color: "text-cyan-400",
     bg: "bg-cyan-500/10 border-cyan-500/20",
     glow: "rgba(103,232,249,0.12)",
@@ -120,7 +120,7 @@ export default function About() {
                     scalable, production-grade web applications using React and modern JavaScript ecosystems.
                   </p>
                   <p>
-                    Core contributor to <strong className="text-blue-400">K-SMART</strong> — a state-scale platform
+                    Core contributor to a <strong className="text-blue-400">state-scale e-governance platform</strong>{" "}
                     serving <strong className="text-cyan-400">35M+ users</strong>. Strong expertise in complex form workflows,
                     state management, and large-scale API integrations.
                   </p>

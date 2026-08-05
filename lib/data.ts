@@ -17,7 +17,7 @@ export const personalInfo = {
   location: "Kannur, Kerala, India",
   linkedin: "https://www.linkedin.com/in/varun-karanda/",
   summary:
-    "Frontend Engineer with 5 years of experience building scalable web applications using React.js, TypeScript, and modern JavaScript (ES6+). Skilled in state management (Redux, Redux-Saga), RESTful API integration, and performance optimization. Core contributor to K-SMART, a state-scale platform supporting 35M+ users. Experienced in complex form workflows, asynchronous data handling, and production debugging. Exploring AI applications using LangChain.",
+    "Frontend Engineer with 5 years of experience building scalable web applications using React.js, TypeScript, and modern JavaScript (ES6+). Skilled in state management (Redux, Redux-Saga), RESTful API integration, and performance optimization. Core contributor to a state-scale platform supporting 35M+ users. Experienced in complex form workflows, asynchronous data handling, and production debugging. Exploring AI applications using LangChain.",
 };
 
 export const stats = [
@@ -68,8 +68,8 @@ export const experience = [
         period: "May 2024 – Present",
         current: true,
         bullets: [
-          "Led end-to-end frontend delivery for K-SMART’s Hindu Marriage (Civil Registration) and Rent Module (Property Tax), contributing to design decisions for scalable multi-step workflows.",
-          "Drove integration and enhancement of civil registration workflows (Birth, Death & Marriage), supporting 35M+ users.",
+          "Led end-to-end frontend delivery for two large citizen-facing service modules on a state-scale e-governance platform, contributing to design decisions for scalable multi-step workflows.",
+          "Drove integration and enhancement of core citizen record registration workflows, supporting 35M+ users.",
           "Contributed to the integration of 150+ REST APIs across large-scale service modules, implementing centralized error handling and diagnosing production issues using K9s and Kubernetes logs.",
           "Partnered on building a document generation service using Puppeteer, Redis, and AWS S3, contributing to Redis-based job deduplication and S3 caching to reduce certificate retrieval time from multi-second rendering to sub-second responses under peak traffic.",
           "Led and mentored a frontend team of 8, conducting structured code reviews with 24–48 hour turnaround, and collaborating with backend and QA teams to maintain release quality.",
@@ -80,8 +80,8 @@ export const experience = [
         period: "Jun 2022 – Apr 2024",
         current: false,
         bullets: [
-          "Developed and maintained the shared React component library used across K-SMART modules, establishing reusable UI patterns that improved consistency and reduced duplication across the platform.",
-          "Initiated development of core civil registration workflows (Birth, Death & Marriage), establishing the foundation for multi-step forms with dynamic validation and role-based access.",
+          "Developed and maintained the shared React component library used across platform modules, establishing reusable UI patterns that improved consistency and reduced duplication across the platform.",
+          "Initiated development of core citizen record registration workflows, establishing the foundation for multi-step forms with dynamic validation and role-based access.",
           "Implemented complex registration flows using React Hook Form and Redux-Saga, improving data consistency and reducing validation errors by ~20% across citizen-facing modules.",
           "Integrated REST APIs across multiple service modules, managing asynchronous state using Redux-Saga and contributing to centralized error handling patterns across the platform.",
         ],
@@ -116,16 +116,16 @@ export const experience = [
 
 export const projects = [
   {
-    name: "K-SMART Civil Registration Platform",
-    tag: "Government of Kerala",
+    name: "State-Scale E-Governance Platform",
+    tag: "Public Sector",
     tech: ["React", "Tailwind", "Redux Saga", "React Hook Form", "REST APIs", "Chakra-UI"],
     description:
-      "State-wide e-governance platform unifying 15+ modules for Local Self Government Institutions, covering civil registration, property tax, building permits, pensions, finance, and more, with real-time tracking and digital certificate issuance, supporting 35M+ users.",
+      "State-wide e-governance platform unifying 15+ citizen service modules for local government bodies, with real-time application tracking and digital certificate issuance, supporting 35M+ users.",
     featured: true,
     icon: "🏛️",
     color: "from-blue-600/20 to-cyan-600/20",
     borderColor: "border-blue-500/30",
-    link: "https://ksmart.lsgkerala.gov.in/ui/web-portal",
+    link: "",
   },
   {
     name: "PDF & Certificate Generation Service",

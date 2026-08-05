@@ -63,13 +63,9 @@ function RoleBlock({
                 <CheckCircle2 size={13} className="text-blue-500 shrink-0 mt-0.5" />
                 <span dangerouslySetInnerHTML={{
                   __html: bullet
-                    // Product / Platform
-                    .replace(/K-SMART/g, '<strong class="text-blue-400">K-SMART</strong>')
-                    .replace(/Hindu Marriage/g, '<strong class="text-slate-200">Hindu Marriage</strong>')
-                    .replace(/Civil Registration/g, '<strong class="text-slate-200">Civil Registration</strong>')
-                    .replace(/Rent Module/g, '<strong class="text-slate-200">Rent Module</strong>')
-                    .replace(/Property Tax/g, '<strong class="text-slate-200">Property Tax</strong>')
-                    .replace(/(Birth, Death & Marriage)/g, '<strong class="text-slate-200">Birth, Death & Marriage</strong>')
+                    // Platform / Domain
+                    .replace(/state-scale e-governance platform/g, '<strong class="text-blue-400">state-scale e-governance platform</strong>')
+                    .replace(/citizen record registration workflows/g, '<strong class="text-slate-200">citizen record registration workflows</strong>')
                     // Metrics
                     .replace(/35M\+ users/g, '<strong class="text-cyan-400 font-bold">35M+ users</strong>')
                     .replace(/150\+ REST APIs/g, '<strong class="text-slate-200">150+ REST APIs</strong>')

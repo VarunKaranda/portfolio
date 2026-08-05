@@ -99,7 +99,7 @@ export default function Footer() {
 
             <p className="text-slate-500 text-sm leading-relaxed mb-5">
               Frontend Engineer crafting scalable, production-grade web applications
-              with React &amp; modern JS. Core contributor to K-SMART serving 35M+ users.
+              with React &amp; modern JS. Core contributor to a state-scale platform serving 35M+ users.
             </p>
 
             {/* Availability badge */}
