@@ -14,7 +14,7 @@ const contactCards = [
   {
     icon: Mail,
     label: "Email",
-    value: "varunkaranda@gmail.com",
+    value: personalInfo.email,
     href: `mailto:${personalInfo.email}`,
     color: "text-blue-400",
     bg: "bg-blue-500/10 border-blue-500/20 hover:border-blue-500/40",

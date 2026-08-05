@@ -35,7 +35,7 @@ const contactItems = [
   {
     icon: Mail,
     label: "Email",
-    display: "varunkaranda@gmail.com",
+    display: personalInfo.email,
     href: `mailto:${personalInfo.email}`,
     color: "text-blue-400",
   },
