@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varun Karanda – Senior Frontend Engineer Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* ─── DESIGN TOKENS ─── */
+    :root {
+      --ink: #0f172a;
+      /* near-black for name & headings */
+      --company: #1e293b;
+      /* deep slate navy for company & role titles */
+      --accent: #1d4ed8;
+      /* strong blue for section titles & headline */
+      --role-color: #0369a1;
+      /* teal-blue accent */
+      --body: #334155;
+      /* refined slate for body copy */
+      --muted: #64748b;
+      /* neutral grey for dates & locations */
+      --rule: #cbd5e1;
+      /* light slate rule under headings */
+      --rule-accent: #93c5fd;
+      /* light blue accent line */
+      --tag: #475569;
+      /* domain/client tag text */
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 9.3pt;
+      color: var(--body);
+      background: #fff;
+      line-height: 1.52;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* ─── PAGE CONTAINER ─── */
+    .page-sheet {
+      width: 210mm;
+      margin: 0 auto;
+      padding: 0;
+      background: #fff;
+    }
+
+    /* ─── HEADER ─── */
+    .header {
+      padding-bottom: 8px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid var(--ink);
+    }
+
+    .header h1 {
+      font-size: 23.5pt;
+      font-weight: 800;
+      color: var(--ink);
+      letter-spacing: -0.5px;
+      line-height: 1.1;
+    }
+
+    .header .headline {
+      font-size: 10.6pt;
+      font-weight: 600;
+      color: var(--accent);
+      margin-top: 4px;
+      letter-spacing: 0.1px;
+    }
+
+    .contact-row {
+      margin-top: 6px;
+      font-size: 8.8pt;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 10px;
+      align-items: center;
+      white-space: nowrap;
+    }
+
+    .contact-row .sep {
+      color: #cbd5e1;
+    }
+
+    .contact-row a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    /* ─── SECTION ─── */
+    .section {
+      margin-top: 10px;
+    }
+
+    .section-title {
+      font-size: 10.6pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--accent);
+      border-bottom: 1.5px solid var(--rule-accent);
+      padding-bottom: 2px;
+      margin-bottom: 6px;
+    }
+
+    /* ─── SUMMARY ─── */
+    .summary p {
+      font-size: 9.2pt;
+      color: var(--body);
+      line-height: 1.53;
+      text-align: justify;
+    }
+
+    /* ─── SKILLS ─── */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 142px 1fr;
+      row-gap: 3.5px;
+    }
+
+    .skills-grid .label {
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--company);
+    }
+
+    .skills-grid .value {
+      font-size: 9pt;
+      color: var(--body);
+    }
+
+    /* ─── EXPERIENCE ─── */
+    .company-block {
+      margin-bottom: 9px;
+    }
+
+    .company-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .company-name {
+      font-size: 10.8pt;
+      font-weight: 700;
+      color: var(--company);
+    }
+
+    .company-loc {
+      font-size: 8.8pt;
+      color: var(--muted);
+      font-style: italic;
+    }
+
+    .role-block {
+      margin-top: 5px;
+      padding-left: 10px;
+      border-left: 2px solid var(--rule-accent);
+    }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .role-title {
+      font-size: 10.3pt;
+      font-weight: 600;
+      color: var(--company);
+    }
+
+    .dates {
+      font-size: 8.8pt;
+      color: var(--muted);
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    ul.bullets {
+      margin-top: 3.5px;
+      padding-left: 14px;
+      list-style-type: disc;
+    }
+
+    ul.bullets li {
+      font-size: 9.1pt;
+      color: var(--body);
+      margin-bottom: 3.2px;
+      line-height: 1.48;
+    }
+
+    ul.bullets li strong {
+      color: var(--company);
+      font-weight: 600;
+    }
+
+    /* ─── PAGE 2 STYLING & DEPTH ─── */
+    .page-2-section {
+      margin-top: 18px;
+    }
+
+    .page-2-section:first-of-type {
+      margin-top: 0;
+    }
+
+    .page-2-section .section-title {
+      font-size: 10.8pt;
+      margin-bottom: 11px;
+      padding-bottom: 2.5px;
+    }
+
+    .project-card {
+      margin-bottom: 15px;
+    }
+
+    .project-header {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+    }
+
+    .project-name {
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: var(--company);
+    }
+
+    .project-tag {
+      font-size: 8.8pt;
+      color: var(--tag);
+      font-style: italic;
+    }
+
+    .project-tech {
+      font-size: 8.8pt;
+      color: var(--role-color);
+      margin-top: 2px;
+      font-weight: 500;
+    }
+
+    .project-tech strong {
+      color: var(--company);
+      font-weight: 600;
+    }
+
+    .project-card ul.bullets {
+      margin-top: 4px;
+      padding-left: 14px;
+      list-style-type: disc;
+    }
+
+    .project-card ul.bullets li {
+      font-size: 9.15pt;
+      color: var(--body);
+      margin-bottom: 3.8px;
+      line-height: 1.5;
+    }
+
+    .certs-list {
+      list-style-type: disc;
+      padding-left: 14px;
+    }
+
+    .certs-list li {
+      font-size: 9.15pt;
+      color: var(--body);
+      margin-bottom: 6px;
+      line-height: 1.5;
+    }
+
+    .certs-list .cert-name {
+      font-weight: 600;
+      color: var(--company);
+    }
+
+    .certs-list .cert-issuer {
+      color: var(--muted);
+    }
+
+    .certs-list a {
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 8.5pt;
+      margin-left: 5px;
+      font-weight: 500;
+    }
+
+    .page-2-edu {
+      margin-top: 18px;
+    }
+
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-top: 4px;
+    }
+
+    .edu-degree {
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--company);
+    }
+
+    .edu-university {
+      font-size: 10.2pt;
+      font-weight: 700;
+      color: var(--company);
+      margin-top: 3px;
+    }
+
+    .edu-college {
+      font-size: 9.2pt;
+      font-weight: 400;
+      color: var(--body);
+      margin-top: 3px;
+    }
+
+    .edu-meta {
+      font-size: 9pt;
+      color: var(--muted);
+      text-align: right;
+      font-weight: 500;
+    }
+
+    /* ─── PAGE BREAK CONTROL ─── */
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    /* ─── PRINT MEDIA ─── */
+    @media print {
+      body {
+        background: #fff;
+      }
+
+      .page-sheet {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+      }
+
+      a {
+        color: var(--accent) !important;
+      }
+    }
+
+    @page {
+      size: A4;
+      margin: 11mm 15mm 11mm 15mm;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="page-sheet">
+
+    <!-- ══════════════════════════════════════════ -->
+    <!--                 PAGE 1                     -->
+    <!-- ══════════════════════════════════════════ -->
+
+    <!-- ══ HEADER ══ -->
+    <header class="header">
+      <h1>Varun Karanda</h1>
+      <div class="headline">Senior Frontend Engineer | React.js | JavaScript | TypeScript | Redux | Scalable Web
+        Applications | AI-Assisted Development</div>
+      <div class="contact-row">
+        <span>+91 80759 72279</span>
+        <span class="sep">|</span>
+        <span>Kannur, Kerala, India</span>
+        <span class="sep">|</span>
+        <span>karandavarun@gmail.com</span>
+        <span class="sep">|</span>
+        <a href="https://www.linkedin.com/in/varun-karanda/">linkedin.com/in/varunkaranda/</a>
+        <span class="sep">|</span>
+        <a href="https://portfolio-tau-inky-33.vercel.app/" target="_blank">portfolio-tau-inky-33.vercel.app</a>
+      </div>
+    </header>
+
+    <!-- ══ SUMMARY ══ -->
+    <section class="section summary">
+      <div class="section-title">Professional Summary</div>
+      <p>
+        <strong>Senior Frontend Engineer</strong> with <strong>5+ years of experience</strong> engineering
+        high-performance, accessible web applications using <strong>React.js, JavaScript (ES6+), and
+          TypeScript</strong>. Core contributor to a <strong>state-scale e-governance platform serving 35M+
+          citizens</strong>, with technical ownership across <strong>150+ REST API integrations</strong>, complex
+        multi-step form workflows, and production debugging. Proven record of <strong>leading and mentoring frontend
+          teams</strong>, establishing shared component libraries, and <strong>optimizing end-to-end web
+          performance</strong>. Leverages modern AI-assisted engineering tools (<strong>Claude Code, OpenAI Codex,
+          Google Antigravity</strong>) to accelerate refactoring, test-driven debugging, and component delivery, while
+        exploring <strong>LangChain, LLMs, and agentic AI workflows</strong>.
+      </p>
+    </section>
+
+    <!-- ══ SKILLS ══ -->
+    <section class="section">
+      <div class="section-title">Technical Skills</div>
+      <div class="skills-grid">
+        <span class="label">Frontend</span>
+        <span class="value">React.js, JavaScript (ES6+), TypeScript, React Hooks, Redux Toolkit, Redux-Saga, React Hook
+          Form, Next.js</span>
+
+        <span class="label">UI &amp; Styling</span>
+        <span class="value">Tailwind CSS, Chakra UI, Styled Components, HTML5, CSS3</span>
+
+        <span class="label">Backend &amp; APIs</span>
+        <span class="value">Node.js, Python (Flask, Django), SQL, REST APIs, API Integration</span>
+
+        <span class="label">Tools &amp; Infrastructure</span>
+        <span class="value">Git, GitHub, Redis, AWS S3, Puppeteer, K9s</span>
+
+        <span class="label">Testing &amp; Quality</span>
+        <span class="value">Vitest, Unit Testing, Component Testing, Test-Driven Debugging</span>
+
+        <span class="label">AI &amp; AI-Assisted Dev</span>
+        <span class="value">Claude Code (CLI), OpenAI Codex (CLI), Google Antigravity (CLI), LangChain, LLM Concepts,
+          Agentic AI</span>
+
+        <span class="label">Engineering Practices</span>
+        <span class="value">Agile, Code Review, Responsive Design, Accessibility, Debugging, Problem Solving</span>
+      </div>
+    </section>
+
+    <!-- ══ EXPERIENCE (COMPLETE ON PAGE 1) ══ -->
+    <section class="section">
+      <div class="section-title">Professional Experience</div>
+
+      <!-- ── Edstem Technologies Pvt. Ltd. ── -->
+      <div class="company-block">
+        <div class="company-header">
+          <span class="company-name">Edstem Technologies Pvt. Ltd.</span>
+          <span class="company-loc">Kochi, Kerala, India</span>
+        </div>
+
+        <!-- Role 1: Software Engineer 2 -->
+        <div class="role-block">
+          <div class="role-header">
+            <span class="role-title">Software Engineer 2</span>
+            <span class="dates">May 2024 &ndash; Present</span>
+          </div>
+          <ul class="bullets">
+            <li>
+              Delivered end-to-end frontend solutions powering both citizen services and government employee workflows
+              on a
+              <strong>state-scale e-governance platform</strong>, establishing scalable state architecture and reusable
+              UI patterns.
+            </li>
+            <li>
+              Owned frontend integration and optimization of core <strong>citizen record registration
+                workflows</strong>, ensuring robust data validation, accessibility, and high availability for
+              <strong>35M+</strong> users.
+            </li>
+            <li>
+              Integrated <strong>150+ REST APIs</strong> across distributed service modules, implementing resilient
+              centralized error handling and diagnosing production anomalies using <strong>K9s</strong> and
+              <strong>Kubernetes</strong> cluster logs.
+            </li>
+            <li>
+              Partnered in building an asynchronous document generation microservice utilizing <strong>Puppeteer, Redis,
+                and AWS S3</strong>; implemented Redis job deduplication and S3 caching strategies that cut certificate
+              retrieval times from multi-second rendering to <strong>sub-second responses</strong> under peak traffic.
+            </li>
+            <li>
+              Led and mentored a frontend <strong>team of 8</strong> engineers, conducting structured code reviews with
+              a <strong>24–48 hour turnaround</strong>, and collaborating with backend and QA teams to maintain rigorous
+              release quality.
+            </li>
+            <li>
+              Leveraged AI-assisted development tools including <strong>Claude Code, OpenAI Codex, and Google
+                Antigravity</strong> to accelerate component scaffolding, complex refactoring, test creation, and
+              edge-case debugging.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Role 2: Software Engineer -->
+        <div class="role-block">
+          <div class="role-header">
+            <span class="role-title">Software Engineer</span>
+            <span class="dates">Jun 2022 &ndash; Apr 2024</span>
+          </div>
+          <ul class="bullets">
+            <li>
+              Engineered and maintained a centralized <strong>React component library</strong> adopted across multiple
+              platform modules, standardizing design tokens and UI consistency while reducing code duplication.
+            </li>
+            <li>
+              Engineered dynamic multi-step registration forms with complex validation rules and role-based access
+              controls using <strong>React Hook Form</strong> and <strong>Redux-Saga</strong>, decreasing user
+              validation errors by <strong>~20%</strong>.
+            </li>
+            <li>
+              Integrated RESTful APIs across core service modules, managing complex asynchronous side effects via
+              <strong>Redux-Saga</strong> and contributing to platform-wide error-handling patterns.
+            </li>
+          </ul>
+        </div>
+
+        <!-- Role 3: Junior Software Engineer -->
+        <div class="role-block">
+          <div class="role-header">
+            <span class="role-title">Junior Software Engineer</span>
+            <span class="dates">Jun 2021 &ndash; May 2022</span>
+          </div>
+          <ul class="bullets">
+            <li>
+              Developed interactive client-facing features for an expert consultation marketplace (<strong>RecSperts
+                &ndash; USA</strong>) using React.js, implementing multi-criteria search filters, real-time booking
+              flows, and provider analytics dashboards.
+            </li>
+            <li>
+              Constructed compliance and risk visualization dashboards for an Australian enterprise cybersecurity
+              platform (<strong>Crown Jewel</strong>), rendering complex asset-protection metrics into responsive,
+              digestible visual panels.
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ── My Softnet ── -->
+      <div class="company-block" style="margin-bottom: 0;">
+        <div class="company-header">
+          <span class="company-name">My Softnet</span>
+          <span class="company-loc">Kerala, India</span>
+        </div>
+        <div class="role-block">
+          <div class="role-header">
+            <span class="role-title">Frontend Intern</span>
+            <span class="dates">Nov 2020 &ndash; May 2021</span>
+          </div>
+          <ul class="bullets">
+            <li>
+              Developed responsive, accessible UI components using React.js, HTML5, and CSS3, translating design mockups
+              into pixel-perfect interfaces with cross-browser compatibility.
+            </li>
+            <li>
+              Collaborated with senior engineers to identify and resolve REST API integration discrepancies in a
+              production environment and assisted in agile feature release cycles.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════ -->
+    <!--                 PAGE 2                     -->
+    <!-- ══════════════════════════════════════════ -->
+    <div class="page-break"></div>
+
+    <!-- ══ PROJECTS ══ -->
+    <section class="section page-2-section">
+      <div class="section-title">Key Projects</div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-name">State-Scale E-Governance Platform</span>
+          <span class="project-tag">&mdash; Public Sector</span>
+        </div>
+        <div class="project-tech"><strong>Technologies:</strong> React.js, JavaScript, Redux-Saga, React Hook Form,
+          Tailwind CSS, REST APIs</div>
+        <ul class="bullets">
+          <li>Implemented high-throughput, multi-step application workflows with dynamic role-based permissions and
+            real-time status tracking, supporting <strong>35M+ citizens and departmental employees</strong> across 15+
+            local governance modules.</li>
+          <li>Engineered accessible, reusable form components adhering to government digital design standards, reducing
+            user input errors and submission latency.</li>
+        </ul>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-name">PDF &amp; Certificate Generation Service</span>
+          <span class="project-tag">&mdash; Infrastructure</span>
+        </div>
+        <div class="project-tech"><strong>Technologies:</strong> Node.js, Puppeteer, Redis, AWS S3, Docker, Kubernetes
+        </div>
+        <ul class="bullets">
+          <li>Designed an asynchronous document rendering pipeline utilizing Puppeteer cluster workers, handling
+            high-volume certificate processing under peak state traffic.</li>
+          <li>Implemented hash-based Redis caching and AWS S3 storage strategies, eliminating redundant document
+            generation and reducing retrieval latency from multiple seconds to <strong>sub-second responses</strong>.
+          </li>
+        </ul>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-name">RecSperts &ndash; Expert Marketplace</span>
+          <span class="project-tag">&mdash; USA Client</span>
+        </div>
+        <div class="project-tech"><strong>Technologies:</strong> React.js, JavaScript, Redux, REST APIs, Tailwind CSS
+        </div>
+        <ul class="bullets">
+          <li>Delivered a multi-category marketplace platform connecting service providers with users, implementing
+            authentication, real-time booking workflows, and client review systems.</li>
+          <li>Constructed reusable UI components and analytics dashboards for provider insights, delivering scalable
+            marketplace functionality with a consistent, responsive design.</li>
+        </ul>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <span class="project-name">Crown Jewel &ndash; Cyber Resilience System</span>
+          <span class="project-tag">&mdash; Australia Client</span>
+        </div>
+        <div class="project-tech"><strong>Technologies:</strong> React.js, JavaScript, Data Visualization, REST APIs
+        </div>
+        <ul class="bullets">
+          <li>Built interactive compliance monitoring and security posture dashboards, rendering complex
+            multi-dimensional asset risk metrics into digestible panels for stakeholders.</li>
+          <li>Developed responsive telemetry views and automated compliance report generation for enterprise executive
+            reviews.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ══ CERTIFICATIONS ══ -->
+    <section class="section page-2-section">
+      <div class="section-title">Certifications &amp; Professional Training</div>
+      <ul class="certs-list">
+        <li>
+          <span class="cert-name">Claude Certified Developer - Foundations</span>
+          <span class="cert-issuer">&mdash; Anthropic</span>
+          <a href="https://www.credly.com/badges/1af45c2a-1a04-4671-bb79-3fc4fa32a8d0" target="_blank">[Verify
+            Credential]</a>
+        </li>
+        <li>
+          <span class="cert-name">Microsoft Azure AI Fundamentals (AI-900)</span>
+          <span class="cert-issuer">&mdash; Microsoft</span>
+          <a href="https://learn.microsoft.com/api/credentials/share/en-us/varunkaranda/34BE79F88F323A65?sharingId=8ABD49D609BE9A1B"
+            target="_blank">[Verify Credential]</a>
+        </li>
+        <li>
+          <span class="cert-name">Claude Code in Action</span>
+          <span class="cert-issuer">&mdash; Anthropic</span>
+          <a href="https://verify.skilljar.com/c/58wqspn5esze" target="_blank">[Verify Credential]</a>
+        </li>
+        <li>
+          <span class="cert-name">Gemini CLI: Code &amp; Create with an Open-Source Agent</span>
+          <span class="cert-issuer">&mdash; Google</span>
+        </li>
+        <li>
+          <span class="cert-name">Agent Skills with Anthropic</span>
+          <span class="cert-issuer">&mdash; Anthropic</span>
+        </li>
+        <li>
+          <span class="cert-name">Agentic AI</span>
+          <span class="cert-issuer">&mdash; DeepLearning.AI</span>
+          <a href="https://learn.deeplearning.ai/certificates/70d5085a-8f64-4675-9151-9f87d6aab875?usp=sharing"
+            target="_blank">[Verify Credential]</a>
+        </li>
+        <li>
+          <span class="cert-name">LangChain for LLM Application Development</span>
+          <span class="cert-issuer">&mdash; DeepLearning.AI / Andrew Ng</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ══ EDUCATION ══ -->
+    <section class="section page-2-section page-2-edu">
+      <div class="section-title">Education</div>
+      <div class="edu-row">
+        <div>
+          <div class="edu-degree"><strong>Bachelor of Technology (B.Tech)</strong></div>
+          <div class="edu-university"><strong>Cochin University of Science and Technology</strong></div>
+          <div class="edu-college">College of Engineering Trikaripur, Kerala, India</div>
+        </div>
+        <div class="edu-meta">
+          2010 &ndash; 2014
+        </div>
+      </div>
+    </section>
+
+  </div>
+</body>
+
+</html>

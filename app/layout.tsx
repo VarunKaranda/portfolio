@@ -15,23 +15,30 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Varun Karanda — Frontend Engineer",
+  title: "Varun Karanda | Senior Frontend Engineer",
   description:
-    "Senior Frontend Engineer with 5 years of experience building scalable, production-grade web applications. Core contributor to a state-scale e-governance platform serving 35M+ users.",
+    "Senior Frontend Engineer with 5+ years of experience engineering high-performance, accessible web applications using React.js, JavaScript, and TypeScript. Core contributor to a state-scale platform serving 35M+ citizens with 150+ REST API integrations.",
   keywords: [
-    "Frontend Engineer",
-    "React Developer",
-    "Software Engineer",
-    "Kerala",
-    "Next.js",
+    "Senior Frontend Engineer",
+    "Senior React Engineer",
+    "React.js",
     "TypeScript",
+    "JavaScript ES6+",
+    "Redux-Saga",
+    "State-Scale E-Governance",
+    "Claude Code",
+    "Google Antigravity",
+    "AI-Assisted Development",
+    "Kerala",
+    "India",
   ],
   authors: [{ name: "Varun Karanda" }],
   openGraph: {
-    title: "Varun Karanda — Frontend Engineer",
+    title: "Varun Karanda | Senior Frontend Engineer",
     description:
-      "5 years building production-grade web apps. Core contributor to a state-scale platform serving 35M+ citizens.",
+      "5+ years engineering high-performance web applications with React.js, TypeScript, and AI-assisted workflows. 35M+ citizens supported.",
     type: "website",
+    url: "https://portfolio-tau-inky-33.vercel.app/",
   },
 };
 
@@ -45,7 +52,7 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${spaceGrotesk.variable} scroll-smooth`}
     >
-      <body className="min-h-screen bg-[#020617] text-slate-200 antialiased overflow-x-hidden">
+      <body className="min-h-screen bg-[#020617] text-slate-200 antialiased overflow-x-hidden selection:bg-blue-500/30 selection:text-white">
         {children}
       </body>
     </html>

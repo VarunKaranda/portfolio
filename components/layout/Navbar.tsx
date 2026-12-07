@@ -1,15 +1,16 @@
 "use client";
+
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Download } from "lucide-react";
 import { personalInfo } from "@/lib/data";
 
 const navLinks = [
   { label: "About", href: "#about" },
-  { label: "Skills", href: "#skills" },
   { label: "Experience", href: "#experience" },
   { label: "Projects", href: "#projects" },
-  { label: "Certifications", href: "#certifications" },
+  { label: "Skills", href: "#skills" },
+  { label: "AI & Engineering", href: "#ai-engineering" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -52,78 +53,71 @@ export default function Navbar() {
       <motion.header
         initial={{ y: -80, opacity: 0 }}
         animate={{ y: 0, opacity: 1 }}
-        transition={{ duration: 0.7, ease: [0.25, 0.46, 0.45, 0.94] }}
+        transition={{ duration: 0.5, ease: [0.25, 0.46, 0.45, 0.94] }}
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           scrolled
-            ? "backdrop-blur-xl bg-[#020617]/80 border-b border-white/5 shadow-lg shadow-blue-500/5"
+            ? "backdrop-blur-xl bg-[#020617]/85 border-b border-white/8 shadow-lg shadow-black/40"
             : "bg-transparent"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-6 py-3 md:py-4 flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-6 py-3.5 md:py-4 flex items-center justify-between">
           {/* Logo */}
           <motion.button
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
-            className="font-heading text-lg font-bold cursor-pointer"
-            whileHover={{ scale: 1.05 }}
-            whileTap={{ scale: 0.97 }}
+            className="font-heading text-lg font-bold cursor-pointer text-left"
+            whileHover={{ scale: 1.02 }}
+            whileTap={{ scale: 0.98 }}
           >
-            <span className="text-gradient">{personalInfo.name.split(" ")[0]}</span>
-            <span className="text-slate-400 text-sm font-normal">
-              .{personalInfo.name.split(" ")[1]}
+            <span className="text-white">Varun</span>
+            <span className="text-blue-400">.Karanda</span>
+            <span className="hidden sm:inline-block text-[11px] font-mono text-slate-400 ml-2 py-0.5 px-2 rounded-full bg-white/5 border border-white/8">
+              Senior Frontend Engineer
             </span>
           </motion.button>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-1">
+          <nav className="hidden lg:flex items-center gap-1">
             {navLinks.map((link) => {
               const isActive = activeSection === link.href.slice(1);
               return (
                 <button
                   key={link.label}
                   onClick={() => handleNav(link.href)}
-                  className={`relative px-4 py-2 text-sm font-medium rounded-lg transition-all duration-200 cursor-pointer ${
+                  className={`relative px-3.5 py-1.5 text-xs md:text-sm font-medium rounded-lg transition-all duration-200 cursor-pointer ${
                     isActive
-                      ? "text-blue-400"
+                      ? "text-blue-400 font-semibold"
                       : "text-slate-400 hover:text-slate-200"
                   }`}
                 >
                   {isActive && (
                     <motion.span
                       layoutId="nav-pill"
-                      className="absolute inset-0 bg-blue-500/10 rounded-lg border border-blue-500/20"
+                      className="absolute inset-0 bg-blue-500/10 rounded-lg border border-blue-500/25"
                       transition={{ type: "spring", stiffness: 300, damping: 30 }}
                     />
                   )}
                   <span className="relative z-10">{link.label}</span>
-                  {/* Animated underbar */}
-                  <motion.span
-                    className="absolute bottom-0.5 left-3 right-3 h-0.5 rounded-full bg-gradient-to-r from-blue-500 to-cyan-400"
-                    initial={{ scaleX: 0 }}
-                    animate={{ scaleX: isActive ? 1 : 0 }}
-                    transition={{ duration: 0.25, ease: "easeOut" }}
-                    style={{ originX: 0.5 }}
-                  />
                 </button>
               );
             })}
-            <motion.a
-              href="/Varun_Karanda_Resume.pdf"
-              download
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.97 }}
-              className="ml-3 px-4 py-2 text-sm font-semibold bg-blue-600 hover:bg-blue-500 text-white rounded-lg transition-colors duration-200 cursor-pointer"
+
+            <a
+              href="/Varun_Karanda_Resume_Optimized.pdf"
+              download="Varun_Karanda_Resume_Optimized.pdf"
+              className="ml-3 inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold bg-blue-600 hover:bg-blue-500 text-white rounded-xl transition-all shadow-md shadow-blue-500/20 cursor-pointer"
             >
-              Resume ↓
-            </motion.a>
+              <Download size={13} />
+              <span>Resume</span>
+            </a>
           </nav>
 
           {/* Mobile toggle */}
           <button
-            className="md:hidden text-slate-400 hover:text-white transition-colors"
+            className="lg:hidden text-slate-400 hover:text-white p-2 rounded-lg bg-white/5 border border-white/8 transition-colors"
             onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle menu"
+            aria-label="Toggle navigation menu"
           >
-            {mobileOpen ? <X size={22} /> : <Menu size={22} />}
+            {mobileOpen ? <X size={20} /> : <Menu size={20} />}
           </button>
         </div>
       </motion.header>
@@ -135,25 +129,26 @@ export default function Navbar() {
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -20 }}
-            transition={{ duration: 0.25 }}
-            className="fixed top-[69px] left-0 right-0 z-40 backdrop-blur-xl bg-[#020617]/95 border-b border-white/5 px-6 py-4 md:hidden"
+            transition={{ duration: 0.2 }}
+            className="fixed top-[65px] left-0 right-0 z-40 backdrop-blur-xl bg-[#020617]/95 border-b border-white/10 px-6 py-5 lg:hidden"
           >
-            <nav className="flex flex-col gap-1">
+            <nav className="flex flex-col gap-1.5">
               {navLinks.map((link) => (
                 <button
                   key={link.label}
                   onClick={() => handleNav(link.href)}
-                  className="text-left px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 rounded-lg transition-all text-sm font-medium cursor-pointer"
+                  className="text-left px-4 py-3 text-slate-300 hover:text-white hover:bg-white/5 rounded-xl transition-all text-sm font-medium cursor-pointer"
                 >
                   {link.label}
                 </button>
               ))}
               <a
-                href="/Varun_Karanda_Resume.pdf"
-                download
-                className="mt-2 px-4 py-3 text-center text-sm font-semibold bg-blue-600 text-white rounded-lg"
+                href="/Varun_Karanda_Resume_Optimized.pdf"
+                download="Varun_Karanda_Resume_Optimized.pdf"
+                className="mt-3 inline-flex items-center justify-center gap-2 px-4 py-3 text-center text-sm font-semibold bg-blue-600 text-white rounded-xl"
               >
-                Download Resume
+                <Download size={15} />
+                <span>Download Resume (PDF)</span>
               </a>
             </nav>
           </motion.div>
