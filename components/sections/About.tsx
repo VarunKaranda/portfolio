@@ -135,13 +135,13 @@ export default function About() {
               <div className="space-y-3.5 text-xs md:text-sm text-slate-300 leading-relaxed">
                 <p>
                   <strong className="text-white">Senior Frontend Engineer</strong> with{" "}
-                  <strong className="text-white">5+ years of experience</strong> engineering high-performance, accessible web applications using React.js, JavaScript (ES6+), and TypeScript.
+                  <strong className="text-white">5+ years of experience</strong> building high-performance, accessible web applications using React.js, JavaScript (ES6+), and TypeScript.
                 </p>
                 <p>
-                  Core contributor to a <strong className="text-blue-400">state-scale e-governance platform serving 35M+ citizens</strong>, holding technical ownership across 150+ REST API integrations, complex multi-step form workflows, and live production debugging with Kubernetes and K9s.
+                  Core contributor to a <strong className="text-blue-400">state-scale e-governance platform serving 35M+ citizens</strong>, contributing to 150+ REST API integrations, complex multi-step form workflows, and production debugging.
                 </p>
                 <p>
-                  Proven record of leading and mentoring frontend teams, standardizing reusable component design systems, and optimizing end-to-end web performance. Leverages modern AI-assisted engineering tools (Claude Code, OpenAI Codex, Google Antigravity) to accelerate refactoring, test-driven debugging, and component delivery, while exploring LangChain, LLMs, and agentic AI workflows.
+                  Experienced in leading feature delivery, mentoring frontend developers, developing shared component libraries, and optimizing application performance. Embraces AI-native engineering practices using tools such as Claude Code, OpenAI Codex, and Google Antigravity to accelerate development, refactoring, testing, and debugging while maintaining code quality and engineering standards.
                 </p>
               </div>
 

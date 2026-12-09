@@ -151,8 +151,8 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.2 }}
             className="text-xl sm:text-2xl md:text-3xl font-heading font-semibold text-slate-200 mb-6 max-w-3xl mx-auto leading-snug"
           >
-            Building scalable digital experiences with{" "}
-            <span className="text-gradient">React</span> and modern frontend engineering.
+            Building high-performance, accessible web experiences with{" "}
+            <span className="text-gradient">React</span>, JavaScript / TypeScript, and AI-native engineering.
           </motion.p>
 
           {/* Value Proposition */}
@@ -162,7 +162,7 @@ export default function Hero() {
             transition={{ duration: 0.5, delay: 0.3 }}
             className="text-sm md:text-base text-slate-400 max-w-2xl mx-auto leading-relaxed mb-8"
           >
-            Frontend engineer with 5+ years of experience building production-grade web applications, complex citizen-facing workflows, and reusable UI systems. Core contributor to large-scale platforms serving 35M+ citizens, leveraging modern AI-assisted engineering tools to accelerate delivery and maintain high architectural rigor.
+            Senior Frontend Engineer with 5+ years of experience building production-grade web applications using React.js, JavaScript (ES6+), and TypeScript. Core contributor to a state-scale e-governance platform serving 35M+ citizens across 150+ REST API integrations and shared component libraries, embracing AI-native engineering practices to accelerate delivery while maintaining strict code quality and engineering standards.
           </motion.p>
 
           {/* Action CTAs */}

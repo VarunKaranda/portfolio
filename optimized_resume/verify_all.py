@@ -8,9 +8,9 @@ p1 = pdf.pages[0].extract_text()
 p2 = pdf.pages[1].extract_text()
 
 # Check Headline
-expected_head_seq = 'React.js | JavaScript | TypeScript'
-assert expected_head_seq in p1, f'Expected "{expected_head_seq}" in PDF Page 1 headline'
-print('[PASS] PDF Headline has React.js | JavaScript | TypeScript in exact order')
+expected_head_seq = 'Senior Frontend Engineer | AI-Native Engineering | React.js | JavaScript | TypeScript | Redux | Scalable Web Applications'
+assert expected_head_seq in p1.replace('\n', ' '), f'Expected "{expected_head_seq}" in PDF Page 1 headline'
+print('[PASS] PDF Headline matches updated Senior Frontend Engineer | AI-Native Engineering | React.js | JavaScript | TypeScript | Redux | Scalable Web Applications')
 
 # Check Experience lead sentence
 expected_se2_lead = 'Delivered end-to-end frontend solutions powering both citizen services and government employee workflows'
@@ -18,11 +18,26 @@ assert expected_se2_lead in p1, f'Expected "{expected_se2_lead}" in PDF Page 1'
 assert 'Architected and delivered' not in p1, 'Old phrase "Architected and delivered" still found in p1'
 print('[PASS] PDF SE2 bullet starts with Option 1B text and does not use "Architected"')
 
-# Check Global Skills retains TypeScript and includes Google Antigravity (CLI)
+# Check Global Skills retains TypeScript and includes Google Antigravity (CLI) and AI & Emerging Technologies
 skills_p1 = p1[p1.find('TECHNICAL SKILLS'):p1.find('PROFESSIONAL EXPERIENCE')]
 assert 'TypeScript' in skills_p1, 'TypeScript missing from global Technical Skills'
 assert 'Google Antigravity (CLI)' in skills_p1, 'Google Antigravity (CLI) missing from PDF Technical Skills'
-print('[PASS] PDF Global Technical Skills retains TypeScript and includes Google Antigravity (CLI)')
+emerging_skills = [
+    'AI & Emerging Technologies',
+    'Claude (Anthropic)',
+    'Generative AI',
+    'Prompt Engineering',
+    'Context Management',
+    'Model Context Protocol (MCP)',
+    'Tool Use',
+    'Agentic AI Workflows',
+    'AI Application Evaluation',
+    'AI Security',
+    'Responsible AI Development',
+]
+for sk in emerging_skills:
+    assert sk in skills_p1.replace('\n', ' '), f'{sk} missing from PDF Technical Skills'
+print('[PASS] PDF Global Technical Skills retains TypeScript, Google Antigravity (CLI), and includes AI & Emerging Technologies')
 
 # Check Projects on Page 2 use JavaScript instead of TypeScript and include departmental employees
 projects_text = p2[:p2.find('CERTIFICATIONS')]
@@ -57,7 +72,9 @@ assert 'Implemented hash-based Redis caching and AWS S3 storage strategies, elim
 assert 'Claude Certified Developer - Foundations' in docx_text, 'Claude Certified Developer - Foundations missing from DOCX'
 assert 'Architected' not in (docx_text + docx_tables_text), 'Architected found in DOCX'
 assert 'Google Antigravity (CLI)' in docx_tables_text, 'Google Antigravity (CLI) missing from DOCX skills'
-print('[PASS] DOCX verified: SE2 Option 1B, Implemented, departmental employees, zero "Architected"')
+for sk in emerging_skills:
+    assert sk in docx_tables_text, f'{sk} missing from DOCX skills'
+print('[PASS] DOCX verified: SE2 Option 1B, Implemented, departmental employees, AI & Emerging Technologies, zero "Architected"')
 
 # DOCX Summary Bold Check
 p_summary = [p for p in doc.paragraphs if 'Senior Frontend Engineer with' in p.text][0]
@@ -67,12 +84,13 @@ assert '5+ years of experience' in sum_bold_runs, '5+ years of experience not bo
 assert 'React.js, JavaScript (ES6+), and TypeScript' in sum_bold_runs, 'Stack not bolded in summary'
 assert 'state-scale e-governance platform serving 35M+ citizens' in sum_bold_runs, 'Platform scale not bolded in summary'
 assert '150+ REST API integrations' in sum_bold_runs, '150+ APIs not bolded in summary'
-assert 'optimizing end-to-end web performance' in sum_bold_runs, 'Performance not bolded in summary'
-assert 'Claude Code, OpenAI Codex, Google Antigravity' in sum_bold_runs, 'AI tools not bolded in summary'
-assert 'LangChain, LLMs, and agentic AI workflows' in sum_bold_runs, 'LangChain/LLMs not bolded in summary'
-assert 'while exploring' in p1, '"while exploring" not found in PDF summary'
-assert 'while exploring' in docx_text, '"while exploring" not found in DOCX summary'
-print('[PASS] DOCX Summary user-specified bolding and "while exploring" verified')
+assert 'leading feature delivery, mentoring frontend developers' in sum_bold_runs, 'Leadership not bolded in summary'
+assert 'optimizing application performance' in sum_bold_runs, 'Performance not bolded in summary'
+assert 'AI-native engineering practices' in sum_bold_runs, 'AI-native engineering practices not bolded in summary'
+assert 'Claude Code, OpenAI Codex, and Google Antigravity' in sum_bold_runs, 'AI tools not bolded in summary'
+assert 'AI-native engineering practices' in p1.replace('\n', ' '), '"AI-native engineering practices" not found in PDF summary'
+assert 'AI-native engineering practices' in docx_text, '"AI-native engineering practices" not found in DOCX summary'
+print('[PASS] DOCX Summary user-specified bolding and updated summary verified')
 
 # DOCX Education Bold Check
 edu_tbl = doc.tables[-1]

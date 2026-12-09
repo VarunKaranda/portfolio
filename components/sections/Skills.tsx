@@ -9,6 +9,7 @@ import {
   Wrench,
   CheckCircle2,
   Sparkles,
+  BrainCircuit,
   ShieldCheck,
   LayoutGrid,
   Layers,
@@ -24,6 +25,7 @@ const categoryIcons: Record<SkillCategory, React.ReactNode> = {
   "Tools & Infrastructure": <Wrench className="w-4 h-4" />,
   "Testing & Quality": <CheckCircle2 className="w-4 h-4" />,
   "AI & AI-Assisted Dev": <Sparkles className="w-4 h-4" />,
+  "AI & Emerging Technologies": <BrainCircuit className="w-4 h-4" />,
   "Engineering Practices": <ShieldCheck className="w-4 h-4" />,
 };
 
@@ -34,6 +36,7 @@ const categoryColors: Record<SkillCategory, string> = {
   "Tools & Infrastructure": "bg-amber-500/15 text-amber-300 border-amber-500/30 hover:bg-amber-500/25",
   "Testing & Quality": "bg-purple-500/15 text-purple-300 border-purple-500/30 hover:bg-purple-500/25",
   "AI & AI-Assisted Dev": "bg-cyan-500/15 text-cyan-300 border-cyan-500/30 hover:bg-cyan-500/25",
+  "AI & Emerging Technologies": "bg-violet-500/15 text-violet-300 border-violet-500/30 hover:bg-violet-500/25",
   "Engineering Practices": "bg-indigo-500/15 text-indigo-300 border-indigo-500/30 hover:bg-indigo-500/25",
 };
 
@@ -44,6 +47,7 @@ const tabGlow: Record<SkillCategory, string> = {
   "Tools & Infrastructure": "rgba(245,158,11,0.3)",
   "Testing & Quality": "rgba(168,85,247,0.3)",
   "AI & AI-Assisted Dev": "rgba(6,182,212,0.3)",
+  "AI & Emerging Technologies": "rgba(139,92,246,0.3)",
   "Engineering Practices": "rgba(99,102,241,0.3)",
 };
 
@@ -54,6 +58,7 @@ const tabDots: Record<SkillCategory, string> = {
   "Tools & Infrastructure": "bg-amber-400",
   "Testing & Quality": "bg-purple-400",
   "AI & AI-Assisted Dev": "bg-cyan-400",
+  "AI & Emerging Technologies": "bg-violet-400",
   "Engineering Practices": "bg-indigo-400",
 };
 
@@ -112,7 +117,7 @@ export default function Skills() {
         </motion.div>
 
         {viewMode === "grid" ? (
-          /* Full Matrix View: All 7 categories visible simultaneously */
+          /* Full Matrix View: All 8 categories visible simultaneously */
           <motion.div
             variants={fadeInUp}
             className="grid md:grid-cols-2 lg:grid-cols-3 gap-5"

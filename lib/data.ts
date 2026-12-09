@@ -7,7 +7,7 @@ export const personalInfo = {
   name: "Varun Karanda",
   title: "Senior Frontend Engineer",
   headline:
-    "Senior Frontend Engineer | React.js | JavaScript | TypeScript | Redux | Scalable Web Applications | AI-Assisted Development",
+    "Senior Frontend Engineer | AI-Native Engineering | React.js | JavaScript | TypeScript | Redux | Scalable Web Applications",
   taglines: [
     "Senior Frontend Engineer",
     "React.js & TypeScript Specialist",
@@ -23,7 +23,7 @@ export const personalInfo = {
   portfolio: "https://portfolio-tau-inky-33.vercel.app/",
   resumeUrl: "/Varun_Karanda_Resume_Optimized.pdf",
   summary:
-    "Senior Frontend Engineer with 5+ years of experience engineering high-performance, accessible web applications using React.js, JavaScript (ES6+), and TypeScript. Core contributor to a state-scale e-governance platform serving 35M+ citizens, with technical ownership across 150+ REST API integrations, complex multi-step form workflows, and production debugging. Proven record of leading and mentoring frontend teams, establishing shared component libraries, and optimizing end-to-end web performance. Leverages modern AI-assisted engineering tools (Claude Code, OpenAI Codex, Google Antigravity) to accelerate refactoring, test-driven debugging, and component delivery, while exploring LangChain, LLMs, and agentic AI workflows.",
+    "Senior Frontend Engineer with 5+ years of experience building high-performance, accessible web applications using React.js, JavaScript (ES6+), and TypeScript. Core contributor to a state-scale e-governance platform serving 35M+ citizens, contributing to 150+ REST API integrations, complex multi-step form workflows, and production debugging. Experienced in leading feature delivery, mentoring frontend developers, developing shared component libraries, and optimizing application performance. Embraces AI-native engineering practices using tools such as Claude Code, OpenAI Codex, and Google Antigravity to accelerate development, refactoring, testing, and debugging while maintaining code quality and engineering standards.",
 };
 
 export const stats = [
@@ -79,6 +79,18 @@ export const skills = {
     "LangChain",
     "LLM Concepts",
     "Agentic AI",
+  ],
+  "AI & Emerging Technologies": [
+    "Claude (Anthropic)",
+    "Generative AI",
+    "Prompt Engineering",
+    "Context Management",
+    "Model Context Protocol (MCP)",
+    "Tool Use",
+    "Agentic AI Workflows",
+    "AI Application Evaluation",
+    "AI Security",
+    "Responsible AI Development",
   ],
   "Engineering Practices": [
     "Agile",

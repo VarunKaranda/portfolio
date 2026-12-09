@@ -105,7 +105,7 @@ def create_resume_docx(output_path):
 
     p_head = doc.add_paragraph()
     set_spacing(p_head, before=1, after=2.5)
-    run_head = p_head.add_run("Senior Frontend Engineer | React.js | JavaScript | TypeScript | Redux | Scalable Web Applications | AI-Assisted Development")
+    run_head = p_head.add_run("Senior Frontend Engineer | AI-Native Engineering | React.js | JavaScript | TypeScript | Redux | Scalable Web Applications")
     run_head.bold = True
     run_head.font.name = 'Arial'
     run_head.font.size = Pt(10.2)
@@ -135,21 +135,21 @@ def create_resume_docx(output_path):
         ("Senior Frontend Engineer", True),
         (" with ", False),
         ("5+ years of experience", True),
-        (" engineering high-performance, accessible web applications using ", False),
+        (" building high-performance, accessible web applications using ", False),
         ("React.js, JavaScript (ES6+), and TypeScript", True),
         (". Core contributor to a ", False),
         ("state-scale e-governance platform serving 35M+ citizens", True),
-        (", with technical ownership across ", False),
+        (", contributing to ", False),
         ("150+ REST API integrations", True),
-        (", complex multi-step form workflows, and production debugging. Proven record of ", False),
-        ("leading and mentoring frontend teams", True),
-        (", establishing shared component libraries, and ", False),
-        ("optimizing end-to-end web performance", True),
-        (". Leverages modern AI-assisted engineering tools (", False),
-        ("Claude Code, OpenAI Codex, Google Antigravity", True),
-        (") to accelerate refactoring, test-driven debugging, and component delivery, while exploring ", False),
-        ("LangChain, LLMs, and agentic AI workflows", True),
-        (".", False)
+        (", complex multi-step form workflows, and production debugging. Experienced in ", False),
+        ("leading feature delivery, mentoring frontend developers", True),
+        (", developing shared component libraries, and ", False),
+        ("optimizing application performance", True),
+        (". Embraces ", False),
+        ("AI-native engineering practices", True),
+        (" using tools such as ", False),
+        ("Claude Code, OpenAI Codex, and Google Antigravity", True),
+        (" to accelerate development, refactoring, testing, and debugging while maintaining code quality and engineering standards.", False)
     ]
     for text, is_bold in summary_runs:
         r = p_sum.add_run(text)
@@ -167,14 +167,15 @@ def create_resume_docx(output_path):
         ("Tools & Infrastructure", "Git, GitHub, Redis, AWS S3, Puppeteer, K9s"),
         ("Testing & Quality", "Vitest, Unit Testing, Component Testing, Test-Driven Debugging"),
         ("AI & AI-Assisted Dev", "Claude Code (CLI), OpenAI Codex (CLI), Google Antigravity (CLI), LangChain, LLM Concepts, Agentic AI"),
+        ("AI & Emerging Technologies", "Claude (Anthropic), Generative AI, Prompt Engineering, Context Management, Model Context Protocol (MCP), Tool Use, Agentic AI Workflows, AI Application Evaluation, AI Security, Responsible AI Development"),
         ("Engineering Practices", "Agile, Code Review, Responsive Design, Accessibility, Debugging, Problem Solving")
     ]
     
     sk_tbl = doc.add_table(rows=len(skills), cols=2)
     sk_tbl.alignment = WD_TABLE_ALIGNMENT.CENTER
     sk_tbl.autofit = False
-    sk_tbl.columns[0].width = Inches(1.55)
-    sk_tbl.columns[1].width = Inches(5.62)
+    sk_tbl.columns[0].width = Inches(1.85)
+    sk_tbl.columns[1].width = Inches(5.32)
     
     skBrd = parse_xml(r'<w:tblBorders xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">'
                       r'<w:top w:val="none"/><w:left w:val="none"/><w:bottom w:val="none"/><w:right w:val="none"/>'
